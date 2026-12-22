@@ -35,7 +35,7 @@ Le dashboard propose un filtre par ville, des indicateurs clés, des graphiques 
 ##  Architecture
 
 
-![Architecture(archi.png)
+![Architecture](archi.png)
 
 **Batch :** API → extraction et transformation Python → PostgreSQL  
 **Streaming :** API → Producer Python → Kafka → Consumer Python → PostgreSQL  
