@@ -34,6 +34,9 @@ Le dashboard propose un filtre par ville, des indicateurs clés, des graphiques 
 
 ##  Architecture
 
+
+![Architecture(./archi.png)
+
 ```mermaid
 flowchart TD
     API[Open-Meteo API]
