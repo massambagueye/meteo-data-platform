@@ -35,22 +35,7 @@ Le dashboard propose un filtre par ville, des indicateurs clés, des graphiques 
 ##  Architecture
 
 
-![Architecture(./archi.png)
-
-```mermaid
-flowchart TD
-    API[Open-Meteo API]
-    API --> B[Python : batch_pipeline.py]
-    API --> H[Python : load_history.py]
-    API --> P[Python : producer.py]
-    P --> K[Apache Kafka : meteo-mesures]
-    K --> C[Python : consumer.py]
-    B --> DB[(PostgreSQL 16)]
-    H --> DB
-    C --> DB
-    DB --> SQL[Analyses SQL]
-    DB --> DASH[Streamlit + Pandas + Plotly]
-```
+![Architecture(archi.png)
 
 **Batch :** API → extraction et transformation Python → PostgreSQL  
 **Streaming :** API → Producer Python → Kafka → Consumer Python → PostgreSQL  
